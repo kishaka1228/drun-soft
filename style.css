@@ -1,0 +1,224 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #1a1a1a;
+    border-bottom: 2px solid #2a2a2a;
+}
+
+.logo {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #00e676;
+}
+
+.subtitle {
+    color: #aaaaaa;
+    margin-top: 8px;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 40px auto;
+    padding: 0 20px;
+    flex: 1;
+}
+
+/* Сетка для 14 карточек */
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.game-card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.game-card:hover {
+    border-color: #00e676;
+    transform: translateY(-3px);
+}
+
+.game-card h2 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.game-card p {
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #1a1a1a;
+    border-bottom: 2px solid #2a2a2a;
+}
+
+.logo {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #00e676;
+}
+
+.subtitle {
+    color: #aaaaaa;
+    margin-top: 8px;
+    margin-bottom: 18px;
+}
+
+.tg-channel-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #24A1DE;
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.tg-channel-btn:hover {
+    background-color: #1e88bd;
+}
+
+.container {
+    max-width: 1240px;
+    width: 100%;
+    margin: 40px auto;
+    padding: 0 20px;
+    flex: 1;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+.game-card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.game-card:hover {
+    border-color: #00e676;
+    transform: translateY(-3px);
+}
+
+.game-card h2 {
+    margin-bottom: 10px;
+    font-size: 19px;
+    color: #ffffff;
+}
+
+.game-card p {
+    color: #bbbbbb;
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s, transform 0.1s;
+    display: inline-block;
+    text-align: center;
+    flex: 1 1 auto;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* Основная кнопка (Android / Базовая) */
+.btn-primary {
+    background-color: #00e676;
+    color: #000000;
+}
+
+.btn-primary:hover {
+    background-color: #00c853;
+}
+
+/* Второстепенная кнопка (iOS / ПК) */
+.btn-secondary {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.btn-secondary:hover {
+    background-color: #444444;
+}
+
+/* Кнопка для модов, читов и взломок */
+.btn-mod {
+    background-color: #ff9100;
+    color: #000000;
+}
+
+.btn-mod:hover {
+    background-color: #ff6d00;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #666666;
+    font-size: 14px;
+    border-top: 1px solid #222;
+}
